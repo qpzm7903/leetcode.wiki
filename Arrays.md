@@ -1,6 +1,6 @@
 ## P35
 对于有数数组，给定target，找出存在的index，或者插入的适合index
-'''java
+```java
     public static int searchInsert(int[] nums, int target) {
         int low=0, high = nums.length-1;
         int middle= 0;
@@ -17,10 +17,10 @@
         if(nums[middle] < target) return middle+1;
         return middle;
     }
-'''
+```
 ## P66
 数组加1运算，数组元素非负，且第一位不是0.
-'''java
+```java
 public int[] plusOne(int[] digits) {
         int n = digits.length;
         int plus = 1;
@@ -39,11 +39,11 @@ public int[] plusOne(int[] digits) {
         }
         return digits;
     }
-'''
+```
 
 ## P119
 关键是使用杨辉三角的性质。将性质编写为代码
-'''java
+```java
 public List<Integer> getRow(int rowIndex) {
         ArrayList<Integer> result = new ArrayList<>(rowIndex + 1);
         if(rowIndex<0) return result;
@@ -55,4 +55,4 @@ public List<Integer> getRow(int rowIndex) {
         }
         return result;
     }
-'''
+```

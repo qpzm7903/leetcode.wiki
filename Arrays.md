@@ -56,3 +56,33 @@ public List<Integer> getRow(int rowIndex) {
         return result;
     }
 ```
+
+
+## P167
+给定数字，在有序数组中查找两个元素，其和正好为给定数字，返回对应位置
+```java
+
+    public int[] twoSum(int[] numbers, int target) {
+        int j=0,i=0;
+        for(;i<numbers.length;i++) {
+            if ((j = binarySearch(numbers, target - numbers[i], i+1, numbers.length - 1)) != -1) {
+                return new int[]{i, j};
+            }
+        }
+        return new int[]{0, 0};
+    }
+
+    public int binarySearch(int[] numbers, int target, int start, int end) {
+        while (start <= end) {
+            int middle = start + (end - start) /2;
+            if (numbers[middle] > target) {
+                end = middle - 1;
+            } else if (numbers[middle] < target) {
+                start = middle + 1;
+            } else {
+                return middle;
+            }
+        }
+        return -1;
+    }
+```

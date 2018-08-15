@@ -3,7 +3,6 @@
 ### P35
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
 
 import org.junit.Test;
 
@@ -45,7 +44,7 @@ public class P35 {
 ### P66
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -90,7 +89,7 @@ public class P66 {
 ### P119
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -135,7 +134,7 @@ public class P66 {
 ### P167
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -182,7 +181,7 @@ public class P167 {
 ### P189
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -229,7 +228,7 @@ public class P167 {
 ### P283
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -418,7 +417,7 @@ public class P283 {
 ### P442
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import java.util.HashMap;
 import java.util.LinkedList;
@@ -469,7 +468,7 @@ public class P442 {
 ### P448
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -531,7 +530,7 @@ public class P448 {
 ### P485
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 /**
  * Created by w84108910 on 2018/8/14.
@@ -557,7 +556,7 @@ public class P485 {
 ### P495
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -604,7 +603,7 @@ public class P495 {
 ### P561
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import java.util.Arrays;
 
@@ -638,7 +637,7 @@ public class P561 {
 ### P566
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 /**
  * Created by w84108910 on 2018/8/14.
@@ -690,7 +689,7 @@ public class P566 {
 ### P766
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -764,7 +763,7 @@ public class P766 {
 ### P832
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 import org.junit.Test;
 
@@ -820,7 +819,7 @@ public class P832 {
 ### P867
 
 ```java
-package main.java.com.weiyicheng.leetcode.array;
+
 
 /**
  * Created by w84108910 on 2018/8/10.

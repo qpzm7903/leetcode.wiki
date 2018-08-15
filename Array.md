@@ -7,7 +7,7 @@
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/7.
+ * Created by on 2018/8/7.
  * 对于有数数组，给定target，找出存在的index，或者插入的适合index
  */
 public class P35 {
@@ -49,7 +49,7 @@ public class P35 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/8.
+ * Created by on 2018/8/8.
  * 也就是数组加1运算，数组元素非负，且第一位不是0.
  */
 
@@ -94,7 +94,7 @@ public class P66 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/8.
+ * Created by on 2018/8/8.
  * 也就是数组加1运算，数组元素非负，且第一位不是0.
  */
 
@@ -139,7 +139,7 @@ public class P66 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/8.
+ * Created by on 2018/8/8.
  */
 public class P167 {
 
@@ -186,7 +186,7 @@ public class P167 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/8.
+ * Created by on 2018/8/8.
  */
 public class P167 {
 
@@ -233,7 +233,7 @@ public class P167 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/9.
+ * Created by on 2018/8/9.
  * 将数组中0的元素放到后面，非零元素相对位置不变
  * 进阶的要求是不适用额外的数组，最小化操作数量
  */
@@ -425,7 +425,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Created by w84108910 on 2018/8/14.
+ * Created by on 2018/8/14.
  * 找出所有出现两次的元素
  * 进阶：
  * 不使用额外的空间以及使用O(n)的时间，一下思路厉害！
@@ -477,7 +477,7 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * Created by w84108910 on 2018/8/15.
+ * Created by on 2018/8/15.
  * 1 ≤ a[i] ≤ n n为数组大小，
  * 输出没有在范围里的数字
  * 进阶是不使用额外的空间，返回的list不算额外的空间。并且使用O(n)的时间。
@@ -533,7 +533,7 @@ public class P448 {
 
 
 /**
- * Created by w84108910 on 2018/8/14.
+ * Created by on 2018/8/14.
  * 给定二进制数组，找到此数组中连续1的最大数量
  */
 public class P485 {
@@ -561,7 +561,7 @@ public class P485 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/15.
+ * Created by on 2018/8/15.
  * 提莫队长的攻击，计算中毒时间
  */
 public class P495 {
@@ -608,7 +608,7 @@ public class P495 {
 import java.util.Arrays;
 
 /**
- * Created by w84108910 on 2018/8/9.
+ * Created by on 2018/8/9.
  * 输入的数组数量为2N，则将2N个int分为N组，for i=0 to n sum+= min(ai,bi) 。理解起来就是，首先排序，然后把前面一半小的加起来？
  * 错误的理解
  *  [1,4,3,2] - > 4 =  min(1,2 )  + min(3,4)
@@ -640,7 +640,7 @@ public class P561 {
 
 
 /**
- * Created by w84108910 on 2018/8/14.
+ * Created by on 2018/8/14.
  * 将数组reshpae，行主序，按行填充。
  * public int[][] matrixReshape(int[][] nums, int r, int c) {
  if(nums.length == 0 || r * c > nums.length * nums[0].length)
@@ -694,7 +694,7 @@ public class P566 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/10.
+ * Created by on 2018/8/10.
  *
  */
 
@@ -768,7 +768,7 @@ public class P766 {
 import org.junit.Test;
 
 /**
- * Created by w84108910 on 2018/8/9.
+ * Created by on 2018/8/9.
  * 给定二维数组表示图像，将图像水平翻转，然后反转，接着返回
  * 水平就是每一行都会反转，[1,0,1,0] -> [0,1,0,1]
  * 反转就是  [ [A] , [B] ] -> [ [B], [A] ]。
@@ -822,7 +822,7 @@ public class P832 {
 
 
 /**
- * Created by w84108910 on 2018/8/10.
+ * Created by on 2018/8/10.
  * 矩阵转置
  */
 public class P867 {
